@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-29T23:13:04+00:00",
+  "scraped_at": "2026-11-30T04:21:09+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -984,6 +984,29 @@
             "display_name": "Boca Juniors vs Gimnasia La Plata - Stream 2 (EN)"
           },
           {
+            "label": "Stream 3 (DE)",
+            "url": "https://admin2.shadow-ran.online/sportdigital.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-23",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "sportdigital.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-23",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Boca Juniors vs Gimnasia La Plata",
+            "matchup": {
+              "home": "Boca Juniors",
+              "away": "Gimnasia La Plata"
+            },
+            "display_name": "Boca Juniors vs Gimnasia La Plata - Stream 3 (DE)"
+          },
+          {
             "label": "afaplay.m3u8",
             "url": "https://daffodil.shadow-ran.online/afaplay.m3u8",
             "type": "m3u8",
@@ -1019,12 +1042,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/espnmx.m3u8",
+            "url": "https://admin2.shadow-ran.online/primemx.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-24",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "espnmx.m3u8",
+            "path": "primemx.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-24",
               "Origin": "https://roxiestreams.su",
@@ -1041,13 +1064,13 @@
             "display_name": "Chivas vs Pachuca - Stream 1"
           },
           {
-            "label": "espnmx.m3u8",
-            "url": "https://daffodil.shadow-ran.online/espnmx.m3u8",
+            "label": "primemx.m3u8",
+            "url": "https://daffodil.shadow-ran.online/primemx.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-24",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "espnmx.m3u8",
+            "path": "primemx.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-24",
               "Origin": "https://roxiestreams.su",
@@ -1061,7 +1084,7 @@
               "home": "Chivas",
               "away": "Pachuca"
             },
-            "display_name": "Chivas vs Pachuca - espnmx.m3u8"
+            "display_name": "Chivas vs Pachuca - primemx.m3u8"
           }
         ]
       },
@@ -1076,12 +1099,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/ncaa6.m3u8",
+            "url": "https://admin2.shadow-ran.online/tudnmx.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-25",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "ncaa6.m3u8",
+            "path": "tudnmx.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-25",
               "Origin": "https://roxiestreams.su",
@@ -1098,13 +1121,13 @@
             "display_name": "Cruz Azul vs León - Stream 1"
           },
           {
-            "label": "ncaa6.m3u8",
-            "url": "https://daffodil.shadow-ran.online/ncaa6.m3u8",
+            "label": "tudnmx.m3u8",
+            "url": "https://daffodil.shadow-ran.online/tudnmx.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-25",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "ncaa6.m3u8",
+            "path": "tudnmx.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-25",
               "Origin": "https://roxiestreams.su",
@@ -1118,7 +1141,7 @@
               "home": "Cruz Azul",
               "away": "León"
             },
-            "display_name": "Cruz Azul vs León - ncaa6.m3u8"
+            "display_name": "Cruz Azul vs León - tudnmx.m3u8"
           }
         ]
       },
@@ -2509,11 +2532,11 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://temp.shadow-ran.online/nhl.m3u8",
+            "url": "https://admin2.shadow-ran.online/nhl.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/nhl-streams-1",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "temp",
+            "subdomain": "admin2",
             "path": "nhl.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/nhl-streams-1",
@@ -3980,6 +4003,7 @@
         "MultiView",
         "Stream 1",
         "Stream 2 (EN)",
+        "Stream 3 (DE)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -7492,6 +7516,29 @@
           "display_name": "Boca Juniors vs Gimnasia La Plata - Stream 2 (EN)"
         },
         {
+          "label": "Stream 3 (DE)",
+          "url": "https://admin2.shadow-ran.online/sportdigital.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-23",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "sportdigital.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-23",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Boca Juniors vs Gimnasia La Plata",
+          "matchup": {
+            "home": "Boca Juniors",
+            "away": "Gimnasia La Plata"
+          },
+          "display_name": "Boca Juniors vs Gimnasia La Plata - Stream 3 (DE)"
+        },
+        {
           "label": "afaplay.m3u8",
           "url": "https://daffodil.shadow-ran.online/afaplay.m3u8",
           "type": "m3u8",
@@ -7516,12 +7563,12 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/espnmx.m3u8",
+          "url": "https://admin2.shadow-ran.online/primemx.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-24",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "espnmx.m3u8",
+          "path": "primemx.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-24",
             "Origin": "https://roxiestreams.su",
@@ -7538,13 +7585,13 @@
           "display_name": "Chivas vs Pachuca - Stream 1"
         },
         {
-          "label": "espnmx.m3u8",
-          "url": "https://daffodil.shadow-ran.online/espnmx.m3u8",
+          "label": "primemx.m3u8",
+          "url": "https://daffodil.shadow-ran.online/primemx.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-24",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "espnmx.m3u8",
+          "path": "primemx.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-24",
             "Origin": "https://roxiestreams.su",
@@ -7558,16 +7605,16 @@
             "home": "Chivas",
             "away": "Pachuca"
           },
-          "display_name": "Chivas vs Pachuca - espnmx.m3u8"
+          "display_name": "Chivas vs Pachuca - primemx.m3u8"
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/ncaa6.m3u8",
+          "url": "https://admin2.shadow-ran.online/tudnmx.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-25",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "ncaa6.m3u8",
+          "path": "tudnmx.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-25",
             "Origin": "https://roxiestreams.su",
@@ -7584,13 +7631,13 @@
           "display_name": "Cruz Azul vs León - Stream 1"
         },
         {
-          "label": "ncaa6.m3u8",
-          "url": "https://daffodil.shadow-ran.online/ncaa6.m3u8",
+          "label": "tudnmx.m3u8",
+          "url": "https://daffodil.shadow-ran.online/tudnmx.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-25",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "ncaa6.m3u8",
+          "path": "tudnmx.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-25",
             "Origin": "https://roxiestreams.su",
@@ -7604,7 +7651,7 @@
             "home": "Cruz Azul",
             "away": "León"
           },
-          "display_name": "Cruz Azul vs León - ncaa6.m3u8"
+          "display_name": "Cruz Azul vs León - tudnmx.m3u8"
         },
         {
           "label": "Stream 2",
@@ -8782,11 +8829,11 @@
       "streams": [
         {
           "label": "Stream 1",
-          "url": "https://temp.shadow-ran.online/nhl.m3u8",
+          "url": "https://admin2.shadow-ran.online/nhl.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/nhl-streams-1",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "temp",
+          "subdomain": "admin2",
           "path": "nhl.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/nhl-streams-1",
@@ -9070,7 +9117,7 @@
       ]
     }
   },
-  "stream_count": 100,
+  "stream_count": 101,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
