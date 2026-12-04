@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T13:49:21+00:00",
+  "scraped_at": "2026-12-04T21:43:38+00:00",
   "base_url": "https://roxiestreams.su",
   "domains": [
     "shadow-ran.online"
@@ -118,6 +118,52 @@
             "display_name": "Bayern München vs Paderborn - Stream 1"
           },
           {
+            "label": "Stream 2 (ES)",
+            "url": "https://admin2.shadow-ran.online/peacock.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "peacock.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-5",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bayern München vs Paderborn",
+            "matchup": {
+              "home": "Bayern München",
+              "away": "Paderborn"
+            },
+            "display_name": "Bayern München vs Paderborn - Stream 2 (ES)"
+          },
+          {
+            "label": "Stream 3 (DE)",
+            "url": "https://admin2.shadow-ran.online/skyde.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-5",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "skyde.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-5",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Bayern München vs Paderborn",
+            "matchup": {
+              "home": "Bayern München",
+              "away": "Paderborn"
+            },
+            "display_name": "Bayern München vs Paderborn - Stream 3 (DE)"
+          },
+          {
             "label": "one.m3u8",
             "url": "https://daffodil.shadow-ran.online/one.m3u8",
             "type": "m3u8",
@@ -153,12 +199,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/f1.m3u8",
+            "url": "https://tedesco.shadow-ran.online/dep.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-9",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "f1.m3u8",
+            "subdomain": "tedesco",
+            "path": "dep.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-9",
               "Origin": "https://roxiestreams.su",
@@ -173,6 +219,143 @@
               "away": "Espanyol"
             },
             "display_name": "Deportivo Alavés vs Espanyol - Stream 1"
+          },
+          {
+            "label": "dep.m3u8",
+            "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-9",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "dep.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-9",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Deportivo Alavés vs Espanyol",
+            "matchup": {
+              "home": "Deportivo Alavés",
+              "away": "Espanyol"
+            },
+            "display_name": "Deportivo Alavés vs Espanyol - dep.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Club Brugge vs SK Beveren",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Club Brugge",
+          "away": "SK Beveren"
+        },
+        "page": "https://roxiestreams.su/soccer-streams-10",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/play.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-10",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "play.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-10",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Club Brugge vs SK Beveren",
+            "matchup": {
+              "home": "Club Brugge",
+              "away": "SK Beveren"
+            },
+            "display_name": "Club Brugge vs SK Beveren - Stream 1"
+          },
+          {
+            "label": "play.m3u8",
+            "url": "https://daffodil.shadow-ran.online/play.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-10",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "play.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-10",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Club Brugge vs SK Beveren",
+            "matchup": {
+              "home": "Club Brugge",
+              "away": "SK Beveren"
+            },
+            "display_name": "Club Brugge vs SK Beveren - play.m3u8"
+          }
+        ]
+      },
+      {
+        "title": "Universitario vs Sport Huancayo",
+        "sport": "soccer",
+        "matchup": {
+          "home": "Universitario",
+          "away": "Sport Huancayo"
+        },
+        "page": "https://roxiestreams.su/soccer-streams-11",
+        "streams": [
+          {
+            "label": "Stream 1",
+            "url": "https://admin2.shadow-ran.online/arsenal.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-11",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "admin2",
+            "path": "arsenal.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-11",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Universitario vs Sport Huancayo",
+            "matchup": {
+              "home": "Universitario",
+              "away": "Sport Huancayo"
+            },
+            "display_name": "Universitario vs Sport Huancayo - Stream 1"
+          },
+          {
+            "label": "arsenal.m3u8",
+            "url": "https://daffodil.shadow-ran.online/arsenal.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-11",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "daffodil",
+            "path": "arsenal.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-11",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Universitario vs Sport Huancayo",
+            "matchup": {
+              "home": "Universitario",
+              "away": "Sport Huancayo"
+            },
+            "display_name": "Universitario vs Sport Huancayo - arsenal.m3u8"
           }
         ]
       },
@@ -354,6 +537,29 @@
             "display_name": "Toulouse vs PSG - Stream 1"
           },
           {
+            "label": "Stream 2 (EN)",
+            "url": "https://tedesco.shadow-ran.online/bein.m3u8",
+            "type": "m3u8",
+            "source_page": "https://roxiestreams.su/soccer-streams-6",
+            "cdn_domain": "shadow-ran.online",
+            "subdomain": "tedesco",
+            "path": "bein.m3u8",
+            "headers": {
+              "Referer": "https://roxiestreams.su/soccer-streams-6",
+              "Origin": "https://roxiestreams.su",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "drm_keys": null,
+            "sport": "soccer",
+            "event_title": "Toulouse vs PSG",
+            "matchup": {
+              "home": "Toulouse",
+              "away": "PSG"
+            },
+            "display_name": "Toulouse vs PSG - Stream 2 (EN)"
+          },
+          {
             "label": "beines.m3u8",
             "url": "https://daffodil.shadow-ran.online/beines.m3u8",
             "type": "m3u8",
@@ -389,12 +595,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/dortmund.m3u8",
+            "url": "https://tedesco.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
-            "subdomain": "admin2",
-            "path": "dortmund.m3u8",
+            "subdomain": "tedesco",
+            "path": "beinhk.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-7",
               "Origin": "https://roxiestreams.su",
@@ -411,13 +617,13 @@
             "display_name": "Bologna vs Roma - Stream 1"
           },
           {
-            "label": "dortmund.m3u8",
-            "url": "https://daffodil.shadow-ran.online/dortmund.m3u8",
+            "label": "beinhk.m3u8",
+            "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-7",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "dortmund.m3u8",
+            "path": "beinhk.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-7",
               "Origin": "https://roxiestreams.su",
@@ -431,7 +637,7 @@
               "home": "Bologna",
               "away": "Roma"
             },
-            "display_name": "Bologna vs Roma - dortmund.m3u8"
+            "display_name": "Bologna vs Roma - beinhk.m3u8"
           }
         ]
       },
@@ -446,12 +652,12 @@
         "streams": [
           {
             "label": "Stream 1",
-            "url": "https://admin2.shadow-ran.online/ply.m3u8",
+            "url": "https://admin2.shadow-ran.online/f1.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-8",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "admin2",
-            "path": "ply.m3u8",
+            "path": "f1.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-8",
               "Origin": "https://roxiestreams.su",
@@ -468,13 +674,13 @@
             "display_name": "Sheffield United vs West Ham United - Stream 1"
           },
           {
-            "label": "ply.m3u8",
-            "url": "https://daffodil.shadow-ran.online/ply.m3u8",
+            "label": "f1.m3u8",
+            "url": "https://daffodil.shadow-ran.online/f1.m3u8",
             "type": "m3u8",
             "source_page": "https://roxiestreams.su/soccer-streams-8",
             "cdn_domain": "shadow-ran.online",
             "subdomain": "daffodil",
-            "path": "ply.m3u8",
+            "path": "f1.m3u8",
             "headers": {
               "Referer": "https://roxiestreams.su/soccer-streams-8",
               "Origin": "https://roxiestreams.su",
@@ -488,7 +694,7 @@
               "home": "Sheffield United",
               "away": "West Ham United"
             },
-            "display_name": "Sheffield United vs West Ham United - ply.m3u8"
+            "display_name": "Sheffield United vs West Ham United - f1.m3u8"
           }
         ]
       }
@@ -1075,10 +1281,12 @@
         "MC Alger vs Zamalek",
         "Wimborne Town vs Bradford City",
         "Bayern München vs Paderborn",
+        "Club Brugge vs SK Beveren",
         "Toulouse vs PSG",
         "Bologna vs Roma",
         "Sheffield United vs West Ham United",
         "Deportivo Alavés vs Espanyol",
+        "Universitario vs Sport Huancayo",
         "Stream Request (Discord)"
       ],
       "links": [
@@ -1143,6 +1351,10 @@
           "url": "https://roxiestreams.su/soccer-streams-5"
         },
         {
+          "label": "Club Brugge vs SK Beveren",
+          "url": "https://roxiestreams.su/soccer-streams-10"
+        },
+        {
           "label": "Toulouse vs PSG",
           "url": "https://roxiestreams.su/soccer-streams-6"
         },
@@ -1157,6 +1369,10 @@
         {
           "label": "Deportivo Alavés vs Espanyol",
           "url": "https://roxiestreams.su/soccer-streams-9"
+        },
+        {
+          "label": "Universitario vs Sport Huancayo",
+          "url": "https://roxiestreams.su/soccer-streams-11"
         },
         {
           "label": "Stream Request (Discord)",
@@ -1246,6 +1462,8 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2 (ES)",
+        "Stream 3 (DE)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -1302,7 +1520,7 @@
       "headings": [],
       "controls": [
         "RoxieStreams",
-        "Soccer (WC 2026)",
+        "Soccer",
         "MLB",
         "NBA",
         "NFL",
@@ -1310,9 +1528,8 @@
         "Fighting",
         "Motorsports",
         "Stream Request (Discord)",
-        "MultiView (NEW)",
+        "MultiView",
         "Stream 1",
-        "PC ONLY (DIRECT)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -1322,7 +1539,7 @@
           "url": "https://roxiestreams.su/"
         },
         {
-          "label": "Soccer (WC 2026)",
+          "label": "Soccer",
           "url": "https://roxiestreams.su/soccer"
         },
         {
@@ -1351,15 +1568,147 @@
         },
         {
           "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/JhkVmejRmn"
+          "url": "https://discord.gg/DT9g7K3ZSM"
         },
         {
-          "label": "MultiView (NEW)",
+          "label": "MultiView",
           "url": "https://roxiestreams.su/multiview"
         },
         {
           "label": "Stream Request (Discord)",
-          "url": "https://discord.gg/JhkVmejRmn"
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.su/soccer-streams-10": {
+      "url": "https://roxiestreams.su/soccer-streams-10",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.su/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.su/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.su/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.su/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.su/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.su/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.su/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.su/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.su/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        }
+      ]
+    },
+    "https://roxiestreams.su/soccer-streams-11": {
+      "url": "https://roxiestreams.su/soccer-streams-11",
+      "title": "Roxiestreams - Watch Live Sports, F1, UFC, NFL, TV",
+      "headings": [],
+      "controls": [
+        "RoxieStreams",
+        "Soccer",
+        "MLB",
+        "NBA",
+        "NFL",
+        "NHL",
+        "Fighting",
+        "Motorsports",
+        "Stream Request (Discord)",
+        "MultiView",
+        "Stream 1",
+        "Switch to Chatango",
+        "Stream Request (Discord)"
+      ],
+      "links": [
+        {
+          "label": "RoxieStreams",
+          "url": "https://roxiestreams.su/"
+        },
+        {
+          "label": "Soccer",
+          "url": "https://roxiestreams.su/soccer"
+        },
+        {
+          "label": "MLB",
+          "url": "https://roxiestreams.su/mlb"
+        },
+        {
+          "label": "NBA",
+          "url": "https://roxiestreams.su/nba"
+        },
+        {
+          "label": "NFL",
+          "url": "https://roxiestreams.su/nfl"
+        },
+        {
+          "label": "NHL",
+          "url": "https://roxiestreams.su/nhl"
+        },
+        {
+          "label": "Fighting",
+          "url": "https://roxiestreams.su/fighting"
+        },
+        {
+          "label": "Motorsports",
+          "url": "https://roxiestreams.su/motorsports"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
+        },
+        {
+          "label": "MultiView",
+          "url": "https://roxiestreams.su/multiview"
+        },
+        {
+          "label": "Stream Request (Discord)",
+          "url": "https://discord.gg/DT9g7K3ZSM"
         }
       ]
     },
@@ -1578,6 +1927,7 @@
         "Stream Request (Discord)",
         "MultiView",
         "Stream 1",
+        "Stream 2 (EN)",
         "Switch to Chatango",
         "Stream Request (Discord)"
       ],
@@ -2889,6 +3239,8 @@
         "https://roxiestreams.su/soccer-streams-1",
         "https://roxiestreams.su/soccer-streams-5",
         "https://roxiestreams.su/soccer-streams-9",
+        "https://roxiestreams.su/soccer-streams-10",
+        "https://roxiestreams.su/soccer-streams-11",
         "https://roxiestreams.su/soccer-streams-2",
         "https://roxiestreams.su/soccer-streams-3",
         "https://roxiestreams.su/soccer-streams-4",
@@ -2967,6 +3319,52 @@
           "display_name": "Bayern München vs Paderborn - Stream 1"
         },
         {
+          "label": "Stream 2 (ES)",
+          "url": "https://admin2.shadow-ran.online/peacock.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "peacock.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-5",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bayern München vs Paderborn",
+          "matchup": {
+            "home": "Bayern München",
+            "away": "Paderborn"
+          },
+          "display_name": "Bayern München vs Paderborn - Stream 2 (ES)"
+        },
+        {
+          "label": "Stream 3 (DE)",
+          "url": "https://admin2.shadow-ran.online/skyde.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-5",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "skyde.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-5",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Bayern München vs Paderborn",
+          "matchup": {
+            "home": "Bayern München",
+            "away": "Paderborn"
+          },
+          "display_name": "Bayern München vs Paderborn - Stream 3 (DE)"
+        },
+        {
           "label": "one.m3u8",
           "url": "https://daffodil.shadow-ran.online/one.m3u8",
           "type": "m3u8",
@@ -2991,12 +3389,12 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/f1.m3u8",
+          "url": "https://tedesco.shadow-ran.online/dep.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-9",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "f1.m3u8",
+          "subdomain": "tedesco",
+          "path": "dep.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-9",
             "Origin": "https://roxiestreams.su",
@@ -3011,6 +3409,121 @@
             "away": "Espanyol"
           },
           "display_name": "Deportivo Alavés vs Espanyol - Stream 1"
+        },
+        {
+          "label": "dep.m3u8",
+          "url": "https://daffodil.shadow-ran.online/dep.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-9",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "dep.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-9",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Deportivo Alavés vs Espanyol",
+          "matchup": {
+            "home": "Deportivo Alavés",
+            "away": "Espanyol"
+          },
+          "display_name": "Deportivo Alavés vs Espanyol - dep.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/play.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-10",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "play.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-10",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Club Brugge vs SK Beveren",
+          "matchup": {
+            "home": "Club Brugge",
+            "away": "SK Beveren"
+          },
+          "display_name": "Club Brugge vs SK Beveren - Stream 1"
+        },
+        {
+          "label": "play.m3u8",
+          "url": "https://daffodil.shadow-ran.online/play.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-10",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "play.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-10",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Club Brugge vs SK Beveren",
+          "matchup": {
+            "home": "Club Brugge",
+            "away": "SK Beveren"
+          },
+          "display_name": "Club Brugge vs SK Beveren - play.m3u8"
+        },
+        {
+          "label": "Stream 1",
+          "url": "https://admin2.shadow-ran.online/arsenal.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-11",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "admin2",
+          "path": "arsenal.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-11",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Universitario vs Sport Huancayo",
+          "matchup": {
+            "home": "Universitario",
+            "away": "Sport Huancayo"
+          },
+          "display_name": "Universitario vs Sport Huancayo - Stream 1"
+        },
+        {
+          "label": "arsenal.m3u8",
+          "url": "https://daffodil.shadow-ran.online/arsenal.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-11",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "daffodil",
+          "path": "arsenal.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-11",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Universitario vs Sport Huancayo",
+          "matchup": {
+            "home": "Universitario",
+            "away": "Sport Huancayo"
+          },
+          "display_name": "Universitario vs Sport Huancayo - arsenal.m3u8"
         },
         {
           "label": "Stream 1",
@@ -3148,6 +3661,29 @@
           "display_name": "Toulouse vs PSG - Stream 1"
         },
         {
+          "label": "Stream 2 (EN)",
+          "url": "https://tedesco.shadow-ran.online/bein.m3u8",
+          "type": "m3u8",
+          "source_page": "https://roxiestreams.su/soccer-streams-6",
+          "cdn_domain": "shadow-ran.online",
+          "subdomain": "tedesco",
+          "path": "bein.m3u8",
+          "headers": {
+            "Referer": "https://roxiestreams.su/soccer-streams-6",
+            "Origin": "https://roxiestreams.su",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "Accept": "*/*"
+          },
+          "drm_keys": null,
+          "sport": "soccer",
+          "event_title": "Toulouse vs PSG",
+          "matchup": {
+            "home": "Toulouse",
+            "away": "PSG"
+          },
+          "display_name": "Toulouse vs PSG - Stream 2 (EN)"
+        },
+        {
           "label": "beines.m3u8",
           "url": "https://daffodil.shadow-ran.online/beines.m3u8",
           "type": "m3u8",
@@ -3172,12 +3708,12 @@
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/dortmund.m3u8",
+          "url": "https://tedesco.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-7",
           "cdn_domain": "shadow-ran.online",
-          "subdomain": "admin2",
-          "path": "dortmund.m3u8",
+          "subdomain": "tedesco",
+          "path": "beinhk.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-7",
             "Origin": "https://roxiestreams.su",
@@ -3194,13 +3730,13 @@
           "display_name": "Bologna vs Roma - Stream 1"
         },
         {
-          "label": "dortmund.m3u8",
-          "url": "https://daffodil.shadow-ran.online/dortmund.m3u8",
+          "label": "beinhk.m3u8",
+          "url": "https://daffodil.shadow-ran.online/beinhk.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-7",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "dortmund.m3u8",
+          "path": "beinhk.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-7",
             "Origin": "https://roxiestreams.su",
@@ -3214,16 +3750,16 @@
             "home": "Bologna",
             "away": "Roma"
           },
-          "display_name": "Bologna vs Roma - dortmund.m3u8"
+          "display_name": "Bologna vs Roma - beinhk.m3u8"
         },
         {
           "label": "Stream 1",
-          "url": "https://admin2.shadow-ran.online/ply.m3u8",
+          "url": "https://admin2.shadow-ran.online/f1.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-8",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "admin2",
-          "path": "ply.m3u8",
+          "path": "f1.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-8",
             "Origin": "https://roxiestreams.su",
@@ -3240,13 +3776,13 @@
           "display_name": "Sheffield United vs West Ham United - Stream 1"
         },
         {
-          "label": "ply.m3u8",
-          "url": "https://daffodil.shadow-ran.online/ply.m3u8",
+          "label": "f1.m3u8",
+          "url": "https://daffodil.shadow-ran.online/f1.m3u8",
           "type": "m3u8",
           "source_page": "https://roxiestreams.su/soccer-streams-8",
           "cdn_domain": "shadow-ran.online",
           "subdomain": "daffodil",
-          "path": "ply.m3u8",
+          "path": "f1.m3u8",
           "headers": {
             "Referer": "https://roxiestreams.su/soccer-streams-8",
             "Origin": "https://roxiestreams.su",
@@ -3260,7 +3796,7 @@
             "home": "Sheffield United",
             "away": "West Ham United"
           },
-          "display_name": "Sheffield United vs West Ham United - ply.m3u8"
+          "display_name": "Sheffield United vs West Ham United - f1.m3u8"
         }
       ]
     },
@@ -3766,7 +4302,7 @@
       ]
     }
   },
-  "stream_count": 36,
+  "stream_count": 44,
   "notes": [
     "Playlist header tags are player hints. Browser CORS requires a server-side proxy."
   ]
